@@ -1,0 +1,23 @@
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+
+# Data / model / cache
+data/
+.safetensors
+*.bin
+*.npy
+spleeter_model/
+bible_speech_datasets/
+music_check_samples/
+.data_cache/
+.demucs_progress/
+__pycache__/
+*.pyc
+.venv/
+
+# Large logs
+*.log
